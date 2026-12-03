@@ -37,7 +37,7 @@ services:
       - ${LT_CERT_DIR:?LT_CERT_DIR is set by scripts/load_test.py}:/llm-cert:ro
 
   fake-llm:
-    image: python:3.11-slim@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535
+    image: python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
     profiles: ["render"]
     environment:
       FAKE_LLM_DELAY_MS: ${LT_LLM_DELAY_MS:-1500}
